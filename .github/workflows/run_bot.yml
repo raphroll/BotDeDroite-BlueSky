@@ -1,4 +1,4 @@
-name: Executer le Bot Bluesky
+name: Executer le Bot Bsky-Masto
 
 on:
   schedule:
