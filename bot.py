@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw, ImageFont
 from mastodon import Mastodon
 
 # ============================================================
-# 1. CHARGEMENT DES DONNÉES
+# 1. CHARGEMENT DES DONNÉES 
 # ============================================================
 with open('donnees.json', 'r', encoding='utf-8') as f:
     donnees = json.load(f)
